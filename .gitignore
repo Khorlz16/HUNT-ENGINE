@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+Hunt-engine-backup/
+
+output/
+*.jsonl
+*.csv
+
+.vscode/
+.idea/
+
+*.log
+.DS_Store
+Thumbs.db
